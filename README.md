@@ -1,1 +1,43 @@
-<img width="1057" height="700" alt="Screenshot 2026-12-13 at 8 55 57 PM" src="https://github.com/user-attachments/assets/5892d81c-462b-41c2-bba7-4180111a6289" />
+## Setup Instructions
+
+
+## Step 1: Download Claude Desktop and sign in to your account.
+
+## Step 2: Connect Job Platforms
+    Navigate to Customize → Connectors.
+    Search for and connect:
+      - Dice
+      - Indeed
+      - Jobs Every Hour
+      - Snagajob
+      - ZipRecruiter
+    Follow the instructions to authorize each connector.
+## Step 3: Add the Job Search Skill
+    Open the `SKILL.md` file from this repository.
+    Copy the entire contents of the file.
+    In Claude, navigate to Customize -> Skills -> Add Skill -> Create Skill.
+    Paste the copied skill instructions.
+    Save and enable the skill.
+    OR...
+    You can download the skill file and upload it directly.
+  
+## Step 4: Customize Your Skill
+    Open the skill file and update the sections to match your prefrences
+
+## Step 5: Create a Job Search Project
+    Navigate to Projects → New Project.
+    Name your project Job Search Assistant.
+    Start a new conversation within the project.
+    Add your resume or any additional background information if needed.
+
+## Step 6: Start Your Job Search
+    Open your project and ask Claude to fetch new jobs.
+    Example prompts:
+      - "Fetch new jobs for me today."
+      - "Find additional jobs that haven't been shown to me."
+      - "Find entry-level Full Stack Software Engineer positions."
+
+## You're all set! Happy job hunting!
+
+## <img width="715" height="860" alt="job-assistant" src="https://github.com/user-attachments/assets/3807b196-1b94-47d1-a598-e9084fd2c9b4" />
+
