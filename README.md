@@ -45,3 +45,5 @@
 
 ## <img width="715" height="860" alt="job-assistant" src="https://github.com/user-attachments/assets/3807b196-1b94-47d1-a598-e9084fd2c9b4" />
 
+## <img width="678" height="846" alt="job-assistant-jobs" src="https://github.com/user-attachments/assets/29706708-c4ee-4188-aced-ef0552623fbd" />
+
