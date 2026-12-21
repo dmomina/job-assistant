@@ -3,9 +3,9 @@
 
 ## Step 1: Download Claude Desktop and sign in to your account.
 
-## Step 2: Connect Job Platforms
+## Step 2: Connect to available Job Plugins
     Navigate to Customize → Connectors.
-    Search for and connect:
+    Search for the following plugins and connect each one:
       - Dice
       - Indeed
       - Jobs Every Hour
@@ -19,7 +19,7 @@
     Paste the copied skill instructions.
     Save and enable the skill.
     OR...
-    You can download the skill file and upload it directly.
+    You can download the skill file and add it directly to the ~/.claude/skills folder.
   
 ## Step 4: Customize Your Skill
     Open the skill file and update the sections to match your prefrences
@@ -36,6 +36,10 @@
       - "Fetch new jobs for me today."
       - "Find additional jobs that haven't been shown to me."
       - "Find entry-level Full Stack Software Engineer positions."
+
+## Step 7: Review & Apply
+    Each job will have an Apply button that takes you directly to the job application. 
+    Once you've reviewed the job, select Yes if you applied or No if you didn't.
 
 ## You're all set! Happy job hunting!
 
